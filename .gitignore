@@ -1,0 +1,8 @@
+# Windows 系統與 Office 暫存檔
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.temp
+*.bak
+.DS_Store
